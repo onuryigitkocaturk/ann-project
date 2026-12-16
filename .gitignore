@@ -1,0 +1,20 @@
+# Raw and converted data (download link in README.md)
+*.xlsx
+data/
+
+# Python
+.venv/
+__pycache__/
+
+# Saved test predictions (recreated by the scripts)
+*.npy
+
+# Course documents and report drafts (contain personal details)
+*.docx
+*.pdf
+report/
+
+# Local settings
+.claude/
+.DS_Store
+~$*
